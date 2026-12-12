@@ -6,7 +6,7 @@
   "description": "Shows an on-screen animation when you sell an item for more than you bought it for.",
   "authors": ["you"],
   "license": "MIT",
-    "icon": "assets/profitpop/icon.png",
+    "icon": "icon.png",
   "environment": "client",
   "entrypoints": {
     "client": ["com.example.profitpop.ProfitMod"]
