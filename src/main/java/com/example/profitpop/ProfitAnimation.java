@@ -27,8 +27,8 @@ public final class ProfitAnimation {
     public static void trigger(double profit, String item) {
         active.add(new Popup(Util.getMeasuringTimeMs(), profit, item));
         MinecraftClient mc = MinecraftClient.getInstance();
-        if (mc != null) {
-            mc.getSoundManager().play(PositionedSoundInstance.master(SoundEvents.ENTITY_PLAYER_LEVELUP, 1.2f, 0.7f));
+               if (mc != null && mc.player != null) {
+            mc.player.playSound(SoundEvents.ENTITY_PLAYER_LEVELUP, 1.0f, 1.2f);
         }
     }
 
