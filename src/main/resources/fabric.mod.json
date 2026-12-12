@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "profitpop",
+  "version": "${version}",
+  "name": "Profit Pop",
+  "description": "Shows an on-screen animation when you sell an item for more than you bought it for.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.profitpop.ProfitMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
